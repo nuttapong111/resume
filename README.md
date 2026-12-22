@@ -1,112 +1,50 @@
-# Portfolio Website - Nuttapong Silwuiti
+# Resume
 
-เว็บไซต์ Portfolio สำหรับการสมัครงานของ นัทธพงศ์ ศิลป์วุฒิ (Nuttapong Silwuiti) - Project Manager & Business Analyst
+เว็บ resume พร้อมหลังบ้านสำหรับเพิ่มและแก้ไขโปรเจกต์
 
-## 🚀 คุณสมบัติ
+- `frontend/` Vue 3 + TypeScript เสิร์ฟด้วย Caddy ซึ่งส่งต่อ `/api/*` ไปที่ backend
+- `backend/` Go + PostgreSQL สร้างตารางและใส่โปรเจกต์ชุดแรกให้เองตอนเริ่มทำงานครั้งแรก
 
-- **Responsive Design** - ใช้งานได้บนทุกอุปกรณ์
-- **Modern UI/UX** - ออกแบบทันสมัยและสวยงาม
-- **Interactive Elements** - เอฟเฟกต์การเคลื่อนไหวที่นุ่มนวล
-- **Portfolio Gallery** - แสดงผลงานพร้อมระบบกรอง
-- **Certificates Showcase** - แสดงใบประกาศนียบัตร
-- **Contact Form** - ฟอร์มติดต่อที่ใช้งานได้
+## โครงสร้าง (Clean Architecture)
 
-## 📁 โครงสร้างไฟล์
+ชั้นในไม่รู้จักชั้นนอก
 
-```
-resume/
-├── index.html          # หน้าเว็บหลัก
-├── styles.css          # ไฟล์ CSS
-├── script.js           # ไฟล์ JavaScript
-└── README.md           # เอกสารอธิบายโปรเจค
-```
+| ชั้น | backend/internal | frontend/src |
+| --- | --- | --- |
+| กฎของข้อมูล | `domain` | `domain` |
+| ขั้นตอนการทำงานและ port | `usecase` | `application` |
+| สิ่งที่ต่อกับภายนอก | `adapter` (HTTP, PostgreSQL, ความปลอดภัย) | `infrastructure` (เรียก API), `presentation` (หน้าเว็บ) |
 
-## 🛠️ เทคโนโลยีที่ใช้
+ข้อความประวัติ ทักษะ การศึกษา และใบประกาศอยู่ที่ `frontend/src/content/profile.ts`
+ส่วนโปรเจกต์แก้ได้จากหลังบ้านที่ `/admin`
 
-- **HTML5** - โครงสร้างเว็บไซต์
-- **CSS3** - การออกแบบและสไตล์
-- **JavaScript (ES6+)** - การโต้ตอบและฟังก์ชัน
-- **Font Awesome** - ไอคอน
-- **Google Fonts** - ฟอนต์ Inter
+## ตัวแปร
 
-## 📱 ฟีเจอร์หลัก
+| service | ชื่อ | ความหมาย |
+| --- | --- | --- |
+| backend | `DATABASE_URL` | ที่อยู่ PostgreSQL |
+| backend | `SETUP_CODE` | รหัสสำหรับตั้งหรือรีเซ็ตรหัสผ่านที่ `/admin/setup` ยาวอย่างน้อย 24 ตัวอักษร |
+| backend | `PORT` | ค่าเริ่มต้น 8080 |
+| backend | `INSECURE_COOKIE` | ใส่ `true` เฉพาะตอนรันในเครื่องที่ไม่มี HTTPS |
+| frontend | `API_UPSTREAM` | host และ port ของ backend |
+| frontend | `VITE_CONTACT_EMAIL` | อีเมลติดต่อบนหน้าเว็บ ใช้ตอน build ถ้าไม่ใส่จะไม่แสดง |
 
-### 1. Navigation
-- เมนูที่ติดตามการเลื่อนหน้า
-- Mobile hamburger menu
-- Smooth scrolling
+## รันในเครื่อง
 
-### 2. Hero Section
-- แนะนำตัวพร้อมรูปโปรไฟล์
-- Call-to-action buttons
-- Typing animation
+ต้องมี Go 1.27, Node.js 22.12 ขึ้นไป และ PostgreSQL
 
-### 3. About Me
-- ข้อมูลส่วนตัวและจุดเด่น
-- Feature cards พร้อมไอคอน
+```sh
+cd backend
+DATABASE_URL=postgres://localhost/resume SETUP_CODE=local-setup-code-for-dev-only INSECURE_COOKIE=true go run ./cmd/api
 
-### 4. Education
-- ประวัติทางการศึกษา
-- ข้อมูลมหาวิทยาลัยและปีที่จบ
-
-### 5. Experience
-- Timeline ประสบการณ์การทำงาน
-- รายละเอียดตำแหน่งและความรับผิดชอบ
-
-### 6. Skills
-- แสดงทักษะพร้อมแถบความก้าวหน้า
-- แบ่งเป็น Hard Skills และ Soft Skills
-
-### 7. Portfolio
-- แกลเลอรี่ผลงาน
-- ระบบกรองตามประเภท
-- Modal สำหรับดูรายละเอียด
-
-### 8. Certificates
-- แสดงใบประกาศนียบัตร
-- Modal สำหรับดูรายละเอียด
-- สถานะใบประกาศนียบัตร
-
-### 9. Contact
-- ฟอร์มติดต่อพร้อม validation
-- ข้อมูลการติดต่อ
-- Social media links
-
-## 🎨 การออกแบบ
-
-- **สีหลัก**: น้ำเงิน (#2563eb) และเหลืองทอง (#fbbf24)
-- **ฟอนต์**: Inter (Google Fonts)
-- **Layout**: CSS Grid และ Flexbox
-- **Animation**: CSS Transitions และ JavaScript
-
-## 📱 Responsive Breakpoints
-
-- **Desktop**: 1200px+
-- **Tablet**: 768px - 1199px
-- **Mobile**: 320px - 767px
-
-## 🚀 การใช้งาน
-
-1. Clone repository:
-```bash
-git clone https://github.com/nuttapong111/resume.git
+cd frontend
+npm install
+npm run dev
 ```
 
-2. เปิดไฟล์ `index.html` ในเบราว์เซอร์
+## เทสต์
 
-3. หรือใช้ Live Server extension ใน VS Code
-
-## 📄 ข้อมูลติดต่อ
-
-- **ชื่อ**: นัทธพงศ์ ศิลป์วุฒิ (Nuttapong Silwuiti)
-- **ตำแหน่ง**: Project Manager & Business Analyst
-- **อีเมล**: nuttapong.silwuti@gmail.com
-- **ที่อยู่**: 32/115 ถ.รามคำแหง2 แขวง ดอกไม้ เขตประเวศ กทม 10250
-
-## 📝 License
-
-MIT License - ใช้ได้อย่างอิสระ
-
----
-
-สร้างด้วย ❤️ โดย Nuttapong Silwuiti
+```sh
+cd backend && TEST_DATABASE_URL=postgres://localhost/resume_test go test ./...
+cd frontend && npm test && npm run build
+```

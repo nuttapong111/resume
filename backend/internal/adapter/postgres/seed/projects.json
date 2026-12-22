@@ -1,0 +1,205 @@
+[
+  {
+    "Slug": "government-big-data-ai",
+    "Section": "company",
+    "Title": "ปิดโครงการ Big Data และ AI ภาครัฐ",
+    "Summary": "เข้ารับช่วงโครงการในระยะสุดท้าย และปิดงานได้ภายใน 2 เดือน",
+    "Organization": "Promes",
+    "Period": "2026",
+    "Role": "Project Manager",
+    "Overview": "โครงการ Big Data และ AI ของหน่วยงานกำกับดูแลด้านสุขภาพอยู่ในช่วงท้ายตอนที่ผมเข้ามารับช่วง ผมเก็บงานที่เหลือ ประสานลูกค้ากับทีมพัฒนา และปิดโครงการภายใน 2 เดือน",
+    "Highlights": [
+      {
+        "Title": "วางแผนช่วงท้าย",
+        "Detail": "รวบรวมงานค้างและจัดลำดับตามกำหนดส่ง"
+      },
+      {
+        "Title": "ทดสอบกับผู้ใช้",
+        "Detail": "วางแผน UAT และติดตามการแก้ไข"
+      },
+      {
+        "Title": "ส่งมอบ",
+        "Detail": "เตรียมการอบรมและเอกสารส่งมอบ"
+      }
+    ],
+    "Tags": [
+      "UAT",
+      "ส่งมอบงาน",
+      "อบรมผู้ใช้"
+    ],
+    "HideClient": true,
+    "WebsiteURL": "",
+    "GithubURL": "",
+    "Cover": "government-big-data-ai.png",
+    "CoverType": "image/png"
+  },
+  {
+    "Slug": "regulation-ai-chatbot",
+    "Section": "company",
+    "Title": "แชตบอต AI ตอบคำถามกฎระเบียบ",
+    "Summary": "แชตบอตที่ตอบคำถามด้านกฎระเบียบผลิตภัณฑ์สุขภาพจากคลังความรู้ของหน่วยงาน",
+    "Organization": "Promes",
+    "Period": "2026",
+    "Role": "Project Manager",
+    "Overview": "หน่วยงานกำกับดูแลด้านสุขภาพต้องการแชตบอตที่ตอบคำถามเรื่องกฎระเบียบโดยอ้างอิงเอกสารของหน่วยงานเอง ผมสร้างแชตบอตด้วย Dify แล้วปรับซ้ำตามผลทดสอบกับชุดคำถามของลูกค้า",
+    "Highlights": [
+      {
+        "Title": "ออกแบบ Workflow",
+        "Detail": "วางลำดับการทำงานของแชตบอตใน Dify ตั้งแต่รับคำถามจนถึงคำตอบ"
+      },
+      {
+        "Title": "ปรับ Prompt",
+        "Detail": "แก้และทดสอบคำสั่งซ้ำกับชุดคำถามของลูกค้า"
+      },
+      {
+        "Title": "จัดคลังความรู้",
+        "Detail": "เตรียมเอกสารให้ AI ค้นหาและอ้างอิงได้"
+      }
+    ],
+    "Tags": [
+      "Dify",
+      "Prompt design",
+      "Knowledge base"
+    ],
+    "HideClient": true,
+    "WebsiteURL": "",
+    "GithubURL": "",
+    "Cover": "regulation-ai-chatbot.png",
+    "CoverType": "image/png"
+  },
+  {
+    "Slug": "ai-document-prescreen",
+    "Section": "company",
+    "Title": "ตรวจเอกสารคำขออนุญาตด้วย AI",
+    "Summary": "ชุดเกณฑ์ที่ให้ AI ตรวจคำขออนุญาตเบื้องต้น และบอกผลผ่านหรือไม่ผ่านเป็นรายข้อ",
+    "Organization": "Promes",
+    "Period": "2026",
+    "Role": "Project Manager",
+    "Overview": "ก่อนที่เจ้าหน้าที่จะพิจารณาคำขออนุญาต AI จะตรวจเอกสารเบื้องต้นให้ก่อน งานของผมคือแปลงข้อกำหนดให้เป็นเกณฑ์ที่ AI ตรวจได้เป็นรายข้อ",
+    "Highlights": [
+      {
+        "Title": "เขียนเกณฑ์",
+        "Detail": "แปลงข้อกำหนดของเอกสารให้เป็นคำสั่งตรวจรายข้อ"
+      },
+      {
+        "Title": "ทดสอบ",
+        "Detail": "เทียบผลตรวจของ AI กับเอกสารตัวอย่าง"
+      },
+      {
+        "Title": "ปรับแก้",
+        "Detail": "แก้เกณฑ์ข้อที่ผลตรวจยังคลาดเคลื่อน"
+      }
+    ],
+    "Tags": [
+      "Document AI",
+      "Prompt criteria",
+      "UAT"
+    ],
+    "HideClient": true,
+    "WebsiteURL": "",
+    "GithubURL": "",
+    "Cover": "ai-document-prescreen.png",
+    "CoverType": "image/png"
+  },
+  {
+    "Slug": "road-surface-analysis",
+    "Section": "company",
+    "Title": "โมเดลวิเคราะห์ผิวถนน",
+    "Summary": "โมเดล Python สำหรับวิเคราะห์สภาพผิวถนน ใช้ในโครงการโครงสร้างพื้นฐานภาครัฐ",
+    "Organization": "Infraplus",
+    "Period": "2022 – 2024",
+    "Role": "Business Analyst และ Project Manager",
+    "Overview": "งานพัฒนาโมเดลวิเคราะห์ผิวถนนให้โครงการโครงสร้างพื้นฐานภาครัฐ ผมดูแลทั้งฝั่งพัฒนาโมเดล เก็บความต้องการ และติดตามแผนงาน",
+    "Highlights": [
+      {
+        "Title": "พัฒนาโมเดล",
+        "Detail": "เขียนโมเดลวิเคราะห์ผิวถนนด้วย Python"
+      },
+      {
+        "Title": "เก็บความต้องการ",
+        "Detail": "สรุปความต้องการของลูกค้าและออกแบบ Wireframe"
+      },
+      {
+        "Title": "ติดตามแผน",
+        "Detail": "วางแผนงานและติดตามความคืบหน้า"
+      }
+    ],
+    "Tags": [
+      "Python",
+      "Data analysis"
+    ],
+    "HideClient": true,
+    "WebsiteURL": "",
+    "GithubURL": "",
+    "Cover": "road-surface-analysis.png",
+    "CoverType": "image/png"
+  },
+  {
+    "Slug": "nurseshift",
+    "Section": "personal",
+    "Title": "NurseShift ระบบจัดตารางเวรพยาบาล",
+    "Summary": "หัวหน้าพยาบาลสร้างตารางเวรทั้งเดือนได้อัตโนมัติ จัดการแผนก พนักงาน และวันลาในที่เดียว",
+    "Organization": "โปรเจกต์ส่วนตัว",
+    "Period": "2025",
+    "Role": "ออกแบบและพัฒนา",
+    "Overview": "เว็บสำหรับหัวหน้าพยาบาลที่ต้องจัดเวรเช้า บ่าย และดึกให้ครบทุกแผนก ระบบสร้างตารางเวรให้อัตโนมัติจากจำนวนพนักงาน วันหยุด และลำดับความสำคัญที่ตั้งไว้ แล้วสรุปจำนวนเวรและชั่วโมงรวมของแต่ละคน",
+    "Highlights": [
+      {
+        "Title": "สร้างตารางเวรอัตโนมัติ",
+        "Detail": "กำหนดกะ วันทำงาน วันหยุด และลำดับความสำคัญ แล้วให้ระบบจัดเวรทั้งเดือน"
+      },
+      {
+        "Title": "จัดการแผนกและพนักงาน",
+        "Detail": "แยกทีมตามแผนก กำหนดจำนวนคนสูงสุด และบันทึกการลา"
+      },
+      {
+        "Title": "แจ้งเตือน",
+        "Detail": "ส่งการแจ้งเตือนในระบบและทางอีเมล"
+      },
+      {
+        "Title": "ออกรายงาน",
+        "Detail": "ส่งออกสรุปเวรของพนักงานเป็น PDF และ Excel"
+      }
+    ],
+    "Tags": [
+      "Go",
+      "Next.js",
+      "PostgreSQL"
+    ],
+    "HideClient": true,
+    "WebsiteURL": "https://frontend-production-1f79.up.railway.app/",
+    "GithubURL": "https://github.com/nuttapong111/nurseshift",
+    "Cover": "nurseshift.jpg",
+    "CoverType": "image/jpeg"
+  },
+  {
+    "Slug": "multi-tenant-lms",
+    "Section": "personal",
+    "Title": "ระบบเรียนออนไลน์สำหรับโรงเรียนกวดวิชา",
+    "Summary": "แพลตฟอร์มเดียวที่หลายสถาบันใช้ร่วมกันได้ โดยแยกข้อมูลของแต่ละแห่ง งานจบ MBA",
+    "Organization": "งานจบ MBA",
+    "Period": "2025 – 2026",
+    "Role": "ออกแบบและพัฒนา",
+    "Overview": "ระบบจัดการการเรียนรู้สำหรับโรงเรียนกวดวิชา ออกแบบให้หลายสถาบันอยู่บนแพลตฟอร์มเดียวกันโดยข้อมูลไม่ปนกัน ทำเป็นโปรเจกต์จบหลักสูตร MBA",
+    "Highlights": [
+      {
+        "Title": "แยกข้อมูลรายสถาบัน",
+        "Detail": "ออกแบบระบบแบบ Multi-tenant"
+      },
+      {
+        "Title": "จัดการบทเรียน",
+        "Detail": "เผยแพร่และจัดการเนื้อหาการเรียนออนไลน์"
+      }
+    ],
+    "Tags": [
+      "Node.js",
+      "Next.js",
+      "PostgreSQL"
+    ],
+    "HideClient": true,
+    "WebsiteURL": "",
+    "GithubURL": "https://github.com/nuttapong111/final_mba_project",
+    "Cover": "multi-tenant-lms.png",
+    "CoverType": "image/png"
+  }
+]
