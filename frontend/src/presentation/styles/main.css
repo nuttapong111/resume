@@ -6,7 +6,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.65 'Anuphan Variable', 'Noto Sans Thai', sans-serif; }
+/* Sukhumvit Set comes with macOS and iOS. It may not be served as a web font without a licence, so other devices get Anuphan. */
+body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.65 'Sukhumvit Set', 'Anuphan Variable', 'Noto Sans Thai', sans-serif; }
 h1, h2, h3, p, ul, dl, dd { margin: 0; }
 h1, h2 { font-weight: 700; line-height: 1.32; }
 h3 { font-weight: 600; line-height: 1.4; font-size: 21px; overflow-wrap: anywhere; }
